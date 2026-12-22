@@ -1,0 +1,98 @@
+[
+  {
+    "_id": "U001",
+    "id_destinasi": 1,
+    "pengulas": "pengunjung_017",
+    "rating": 5,
+    "tanggal": "2026-01-05",
+    "teks": "Sunset indah, ombak cocok untuk belajar selancar."
+  },
+  {
+    "_id": "U002",
+    "id_destinasi": 1,
+    "pengulas": "pengunjung_042",
+    "rating": 3,
+    "tanggal": "2026-01-12",
+    "teks": "Parkir penuh saat akhir pekan."
+  },
+  {
+    "_id": "U003",
+    "id_destinasi": 1,
+    "pengulas": "pengunjung_108",
+    "rating": 4,
+    "tanggal": "2026-02-02",
+    "teks": "Pantai ramai tapi bersih."
+  },
+  {
+    "_id": "U004",
+    "id_destinasi": 2,
+    "pengulas": "pengunjung_023",
+    "rating": 5,
+    "tanggal": "2026-01-08",
+    "teks": "Pura di atas batu karang, sangat memukau."
+  },
+  {
+    "_id": "U005",
+    "id_destinasi": 2,
+    "pengulas": "pengunjung_061",
+    "rating": 4,
+    "tanggal": "2026-01-20",
+    "teks": "Datang sore hari agar dapat sunset."
+  },
+  {
+    "_id": "U006",
+    "id_destinasi": 2,
+    "pengulas": "pengunjung_090",
+    "rating": 2,
+    "tanggal": "2026-02-14",
+    "teks": "Antrean panjang dan pelayanan kurang ramah."
+  },
+  {
+    "_id": "U007",
+    "id_destinasi": 3,
+    "pengulas": "pengunjung_005",
+    "rating": 5,
+    "tanggal": "2026-01-15",
+    "teks": "Tari Legong malam hari luar biasa."
+  },
+  {
+    "_id": "U008",
+    "id_destinasi": 3,
+    "pengulas": "pengunjung_077",
+    "rating": 4,
+    "tanggal": "2026-02-21",
+    "teks": "Arsitektur istana indah dan terawat."
+  },
+  {
+    "_id": "U009",
+    "id_destinasi": 4,
+    "pengulas": "pengunjung_014",
+    "rating": 4,
+    "tanggal": "2026-01-03",
+    "teks": "Ombak tenang, aman untuk anak-anak."
+  },
+  {
+    "_id": "U010",
+    "id_destinasi": 4,
+    "pengulas": "pengunjung_033",
+    "rating": 5,
+    "tanggal": "2026-01-25",
+    "teks": "Sunrise terbaik di Bali."
+  },
+  {
+    "_id": "U011",
+    "id_destinasi": 4,
+    "pengulas": "pengunjung_058",
+    "rating": 4,
+    "tanggal": "2026-02-08",
+    "teks": "Jalur sepeda nyaman di pagi hari."
+  },
+  {
+    "_id": "U012",
+    "id_destinasi": 4,
+    "pengulas": "pengunjung_120",
+    "rating": 3,
+    "tanggal": "2026-02-27",
+    "teks": "Harga makanan di pinggir pantai agak mahal."
+  }
+]

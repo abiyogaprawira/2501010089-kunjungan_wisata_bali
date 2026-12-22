@@ -1,0 +1,27 @@
+nama_kolom,tipe_data,satuan,definisi,rentang_nilai,contoh_nilai,n_missing,pct_missing,n_unik,wajib_isi,sumber_kolom
+id_transaksi,int64,-,Identitas unik setiap transaksi kunjungan,1 - 60,1,0,0.0,60,True,mentah
+tanggal,datetime64[ns],tanggal,Tanggal terjadinya kunjungan (YYYY-MM-DD),2026-01-01 - 2026-03-01,2026-01-01,0,0.0,60,True,mentah
+nama_destinasi,object,-,Nama objek wisata tujuan kunjungan,"Sanur, Pantai Kuta, Tanah Lot, Ubud Palace",Sanur,0,0.0,4,True,mentah
+kategori,object,-,Klasifikasi jenis destinasi (Pantai/Pura/Budaya),"Pantai, Pura, Budaya",Pantai,0,0.0,3,True,mentah
+asal_pengunjung,object,-,Asal pengunjung setelah normalisasi: Domestik atau Mancanegara (mapping di docs/mapping_kategori.json),"Mancanegara, Domestik",Mancanegara,0,0.0,2,True,turunan
+jumlah_pengunjung,int64,orang,Jumlah pengunjung tercatat pada transaksi,51 - 398,319,0,0.0,56,True,mentah
+pendapatan,int64,IDR,Total pendapatan tiket pada transaksi,501862 - 4934022,4911723,0,0.0,60,True,mentah
+ulasan,object,-,Teks ulasan pengunjung apa adanya,"Harga tiket terjangkau dan bersih.,  parkir penuh, tapi pemandangan indah , Pelayanan kurang ramah :(, Tempatnya BAGUS sekali!!! recommended.",Harga tiket terjangkau dan bersih.,0,0.0,4,True,mentah
+asal_pengunjung_raw,object,-,"Nilai asal pengunjung sebelum normalisasi, disimpan untuk penelusuran","Mancanegara, Asing, DOMESTIK, domestik, mancanegara ",Mancanegara,0,0.0,5,True,mentah
+tahun,int64,tahun,Tahun dari kolom tanggal,2026 - 2026,2026,0,0.0,1,True,turunan
+bulan,int64,bulan (1-12),Bulan dari kolom tanggal,1 - 3,1,0,0.0,3,True,turunan
+kuartal,int64,kuartal (1-4),Kuartal dari kolom tanggal,1 - 1,1,0,0.0,1,True,turunan
+hari,object,-,Nama hari dalam bahasa Indonesia dari kolom tanggal,"Kamis, Jumat, Sabtu, Minggu, Senin ...",Kamis,0,0.0,7,True,turunan
+minggu_ke,int64,minggu ISO (1-53),Nomor minggu ISO dari kolom tanggal,1 - 9,1,0,0.0,9,True,turunan
+akhir_pekan,bool,boolean,True bila tanggal jatuh pada Sabtu atau Minggu,"False, True",False,0,0.0,2,True,turunan
+high_season,bool,boolean,"True bila bulan Juli, Agustus, atau Desember (musim ramai Bali); selalu False pada cakupan Jan-Mar",False,False,0,0.0,1,True,turunan
+hari_libur,bool,boolean,True bila tanggal termasuk libur nasional pada daftar LIBUR_NASIONAL,"False, True",True,0,0.0,2,True,turunan
+ulasan_bersih,object,-,"Ulasan setelah huruf kecil, tanda baca dan spasi berlebih dibuang","harga tiket terjangkau dan bersih, parkir penuh tapi pemandangan indah, pelayanan kurang ramah, tempatnya bagus sekali recommended",harga tiket terjangkau dan bersih,0,0.0,4,True,turunan
+ulasan_token,object,-,Ulasan bersih tanpa stopword bahasa Indonesia,"harga tiket terjangkau bersih, parkir penuh pemandangan indah, pelayanan kurang ramah, tempatnya bagus recommended",harga tiket terjangkau bersih,0,0.0,4,True,turunan
+jumlah_kata,int64,kata,Jumlah kata pada ulasan_token,3 - 4,4,0,0.0,2,True,turunan
+pendapatan_per_pengunjung,float64,IDR/orang,Pendapatan dibagi jumlah pengunjung,1261.0 - 77101.0,15397.0,0,0.0,60,True,turunan
+segmen_kunjungan,object,-,"Tingkat keramaian: Sepi (<=100), Sedang (101-200), Ramai (201-300), Sangat Ramai (>300) pengunjung","Sangat Ramai, Sepi, Ramai, Sedang",Sangat Ramai,0,0.0,4,True,turunan
+pengunjung_ma7,float64,orang,"Rata-rata pengunjung 7 transaksi terakhir (termasuk hari ini), untuk melihat tren mingguan",130.9 - 355.0,319.0,0,0.0,58,True,turunan
+delta_pengunjung,float64,orang,Selisih pengunjung dengan transaksi hari sebelumnya; kosong pada baris pertama karena tidak ada pembanding,-341.0 - 293.0,72.0,1,1.67,59,False,turunan
+pengunjung_minmax,float64,skala 0-1,"Jumlah pengunjung diskalakan min-max (min 51, max 398)",0.0 - 1.0,0.772,0,0.0,56,True,turunan
+pengunjung_z,float64,simpangan baku,"Z-score jumlah pengunjung (mean 210.3, std 108.6347)",-1.466 - 1.728,1.001,0,0.0,56,True,turunan

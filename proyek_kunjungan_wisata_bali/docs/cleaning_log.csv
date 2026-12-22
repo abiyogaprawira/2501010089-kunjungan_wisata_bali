@@ -1,0 +1,10 @@
+no,langkah,aturan,baris_terdampak,alasan
+1,nama kolom,rename ke snake_case; hapus kolom kosong ['Keterangan'],9,konsisten dengan naming convention dan mudah dipanggil di kode
+2,duplikat penuh,drop_duplicates(),4,baris identik tersalin dua kali saat ekspor
+3,nama destinasi,strip + spasi ganda -> satu + title(),20,satu destinasi harus punya satu ejaan agar agregasi benar
+4,tanggal,"parse format %Y-%m-%d, %d/%m/%Y, %Y/%m/%d -> YYYY-MM-DD",24,format campuran membuat urutan dan filter tanggal salah
+5,jumlah_pengunjung,hapus teks/pemisah ribuan -> integer,5,angka tersimpan sebagai teks tidak bisa dihitung
+6,pendapatan,hapus teks/pemisah ribuan -> integer,18,angka tersimpan sebagai teks tidak bisa dihitung
+7,baris tidak valid,hapus bila tanggal kosong / jumlah <= 0 / destinasi di luar daftar,3,"baris uji coba dan salah input, bukan transaksi sebenarnya"
+8,duplikat kunci,"drop_duplicates(subset='id_transaksi', keep='first')",2,id yang sama terinput ulang dengan jumlah berbeda; entri pertama dianggap sah
+9,kategori,kategori = DAFTAR_DESTINASI[nama_destinasi],10,kategori kosong/huruf kecil; kategori ditentukan oleh destinasi

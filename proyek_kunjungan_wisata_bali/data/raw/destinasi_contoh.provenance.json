@@ -1,0 +1,11 @@
+{
+  "berkas": "data/raw/destinasi_contoh.xml",
+  "judul": "Contoh profil destinasi dalam XML",
+  "isi": "1 destinasi (Tanah Lot) dengan 2 ulasan, untuk pembanding XML vs JSON",
+  "sumber": "Data contoh FIKTIF untuk praktikum BIFP-243; nama pengulas berupa pseudonim",
+  "tanggal_akuisisi": "2026-12-16",
+  "lisensi": "hanya untuk keperluan pembelajaran",
+  "data_pribadi": "tidak ada",
+  "checksum_sha256": "897c72df052afc08a6dc3607ff57464598b13ec80ef2572ef20ad3ffc9b9ae99",
+  "catatan": "READ-ONLY. Hasil CRUD disimpan ke data/interim."
+}

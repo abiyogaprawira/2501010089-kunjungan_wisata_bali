@@ -1,0 +1,11 @@
+{
+  "berkas": "data/raw/destinasi.json",
+  "judul": "Profil destinasi wisata Bali (dokumen JSON)",
+  "isi": "4 dokumen destinasi, 12 ulasan, 4 metadata foto",
+  "sumber": "Data contoh FIKTIF untuk praktikum BIFP-243; nama pengulas berupa pseudonim",
+  "tanggal_akuisisi": "2026-12-16",
+  "lisensi": "hanya untuk keperluan pembelajaran",
+  "data_pribadi": "tidak ada",
+  "checksum_sha256": "adeba3d79b03fb1edca3a91afcd410323bc712a0f44261911fc1a561ee7b68d7",
+  "catatan": "READ-ONLY. Hasil CRUD disimpan ke data/interim."
+}

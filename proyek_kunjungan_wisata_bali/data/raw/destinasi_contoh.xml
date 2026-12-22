@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<daftar_destinasi>
+  <destinasi id="2" kategori="Pura">
+    <nama>Tanah Lot</nama>
+    <lokasi kabupaten="Tabanan" lat="-8.6212" lon="115.0868"/>
+    <aturan_berpakaian kamen_wajib="true"/>
+    <ulasan id="U004" rating="5">Pura di atas batu karang, sangat memukau.</ulasan>
+    <ulasan id="U005" rating="4">Datang sore hari agar dapat sunset.</ulasan>
+  </destinasi>
+</daftar_destinasi>

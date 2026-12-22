@@ -1,0 +1,35 @@
+{
+  "dibuat": "2026-12-22T13:33:40",
+  "sumber": "data/interim/transaksi_bersih.csv",
+  "jumlah_baris": 60,
+  "jumlah_kolom_awal": 8,
+  "jumlah_kolom_akhir": 26,
+  "kolom_baru": [
+    "asal_pengunjung_raw",
+    "tahun",
+    "bulan",
+    "kuartal",
+    "hari",
+    "minggu_ke",
+    "akhir_pekan",
+    "high_season",
+    "hari_libur",
+    "ulasan_bersih",
+    "ulasan_token",
+    "jumlah_kata",
+    "pendapatan_per_pengunjung",
+    "segmen_kunjungan",
+    "pengunjung_ma7",
+    "delta_pengunjung",
+    "pengunjung_minmax",
+    "pengunjung_z"
+  ],
+  "langkah": [
+    "normalisasi asal_pengunjung (mapping_kategori.json)",
+    "parsing tanggal + komponen waktu",
+    "normalisasi teks ulasan",
+    "fitur turunan",
+    "reshape wide/long",
+    "scaling min-max & z-score (scaler_params.json)"
+  ]
+}

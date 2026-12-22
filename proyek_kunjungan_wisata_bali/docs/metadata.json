@@ -1,0 +1,38 @@
+{
+  "judul": "Dataset Kunjungan Wisata Hasil Praktikum BIFP-243",
+  "deskripsi": "Dataset transaksi kunjungan objek wisata di Bali hasil pembersihan (Pertemuan 8) dan transformasi (Pertemuan 9) pada praktikum Akuisisi dan Manajemen Data.",
+  "versi": "1.0.1",
+  "penanggung_jawab": {
+    "nama": "NAMA MAHASISWA",
+    "nim": "NIM",
+    "email": "EMAIL"
+  },
+  "institusi": "INSTIKI - Program Studi Informatika",
+  "sumber_data": [
+    {
+      "nama": "Data contoh fiktif praktikum Pertemuan 8-9 (dibangkitkan dengan seed 7)",
+      "url": "-",
+      "metode": "dibangkitkan dengan numpy",
+      "lisensi": "CC BY 4.0"
+    }
+  ],
+  "periode_cakupan": {
+    "mulai": "2026-01-01",
+    "selesai": "2026-03-01"
+  },
+  "jumlah_record": 60,
+  "jumlah_kolom": 26,
+  "format_berkas": [
+    "csv"
+  ],
+  "lisensi_dataset": "CC BY-NC 4.0",
+  "berisi_data_pribadi": false,
+  "tindakan_privasi": "Data fiktif; tidak ada nama, kontak, atau identitas pengunjung",
+  "batasan_penggunaan": "Hanya mencakup Januari-Maret 2026, sehingga tidak dapat dipakai untuk menyimpulkan pola musiman tahunan.",
+  "waktu_pembuatan": "2026-12-22T13:38:41",
+  "berkas": "data/final/dataset_kunjungan_wisata_v1.0.1.csv",
+  "checksum_sha256": "82415cc49a81e32f133d6723b6ef6f01f245dfec8f48c6608c7b1e4d24664d5f",
+  "data_dictionary": "docs/data_dictionary.csv",
+  "riwayat_transformasi": "docs/catatan_transformasi.json",
+  "cara_sitasi": "NAMA (2026). Dataset Kunjungan Wisata Praktikum BIFP-243, versi 1.0.1. INSTIKI."
+}

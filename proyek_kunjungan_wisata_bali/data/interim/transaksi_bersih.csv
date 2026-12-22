@@ -1,0 +1,61 @@
+id_transaksi,tanggal,nama_destinasi,kategori,asal_pengunjung,jumlah_pengunjung,pendapatan,ulasan
+1,2026-01-01,Sanur,Pantai,Mancanegara,319,4911723,Harga tiket terjangkau dan bersih.
+2,2026-01-02,Pantai Kuta,Pantai,Asing,391,4493830," parkir penuh, tapi pemandangan indah "
+3,2026-01-03,Tanah Lot,Pura,Asing,51,1061759,Pelayanan kurang ramah :(
+4,2026-01-04,Ubud Palace,Budaya,DOMESTIK,337,3547037,Harga tiket terjangkau dan bersih.
+5,2026-01-05,Sanur,Pantai,DOMESTIK,258,815244,Harga tiket terjangkau dan bersih.
+6,2026-01-06,Sanur,Pantai,Mancanegara,98,3238603,Pelayanan kurang ramah :(
+7,2026-01-07,Sanur,Pantai,domestik,203,546668," parkir penuh, tapi pemandangan indah "
+8,2026-01-08,Sanur,Pantai,Asing,211,3763888,Pelayanan kurang ramah :(
+9,2026-01-09,Pantai Kuta,Pantai,Mancanegara,305,698266,Harga tiket terjangkau dan bersih.
+10,2026-01-10,Tanah Lot,Pura,Asing,388,3021468,Pelayanan kurang ramah :(
+11,2026-01-11,Ubud Palace,Budaya,domestik,114,4775179," parkir penuh, tapi pemandangan indah "
+12,2026-01-12,Sanur,Pantai,Mancanegara,364,2519169," parkir penuh, tapi pemandangan indah "
+13,2026-01-13,Pantai Kuta,Pantai,mancanegara ,316,3680239,Tempatnya BAGUS sekali!!! recommended.
+14,2026-01-14,Tanah Lot,Pura,Mancanegara,77,1983012,Tempatnya BAGUS sekali!!! recommended.
+15,2026-01-15,Ubud Palace,Budaya,Asing,206,4723020,Harga tiket terjangkau dan bersih.
+16,2026-01-16,Ubud Palace,Budaya,DOMESTIK,58,1570391,Pelayanan kurang ramah :(
+17,2026-01-17,Ubud Palace,Budaya,Mancanegara,297,4032052,Pelayanan kurang ramah :(
+18,2026-01-18,Pantai Kuta,Pantai,DOMESTIK,150,4479538,Harga tiket terjangkau dan bersih.
+19,2026-01-19,Sanur,Pantai,DOMESTIK,304,1984722,Harga tiket terjangkau dan bersih.
+20,2026-01-20,Ubud Palace,Budaya,Asing,360,3627417," parkir penuh, tapi pemandangan indah "
+21,2026-01-21,Pantai Kuta,Pantai,DOMESTIK,348,4701878,Pelayanan kurang ramah :(
+22,2026-01-22,Pantai Kuta,Pantai,domestik,398,501862,Harga tiket terjangkau dan bersih.
+23,2026-01-23,Sanur,Pantai,Asing,57,4394751,Tempatnya BAGUS sekali!!! recommended.
+24,2026-01-24,Sanur,Pantai,DOMESTIK,291,718512,Tempatnya BAGUS sekali!!! recommended.
+25,2026-01-25,Pantai Kuta,Pantai,Asing,193,3433674," parkir penuh, tapi pemandangan indah "
+26,2026-01-26,Pantai Kuta,Pantai,mancanegara ,178,4637902,Tempatnya BAGUS sekali!!! recommended.
+27,2026-01-27,Sanur,Pantai,Asing,260,1863012,Tempatnya BAGUS sekali!!! recommended.
+28,2026-01-28,Sanur,Pantai,DOMESTIK,281,688654," parkir penuh, tapi pemandangan indah "
+29,2026-01-29,Ubud Palace,Budaya,mancanegara ,226,4934022,Pelayanan kurang ramah :(
+30,2026-01-30,Ubud Palace,Budaya,domestik,94,2521069,Harga tiket terjangkau dan bersih.
+31,2026-01-31,Sanur,Pantai,DOMESTIK,59,2586338,Tempatnya BAGUS sekali!!! recommended.
+32,2026-02-01,Pantai Kuta,Pantai,mancanegara ,352,2622636,Tempatnya BAGUS sekali!!! recommended.
+33,2026-02-02,Pantai Kuta,Pantai,Asing,226,1515805,Pelayanan kurang ramah :(
+34,2026-02-03,Sanur,Pantai,domestik,177,1360251," parkir penuh, tapi pemandangan indah "
+35,2026-02-04,Tanah Lot,Pura,mancanegara ,55,1590555,Harga tiket terjangkau dan bersih.
+36,2026-02-05,Pantai Kuta,Pantai,DOMESTIK,194,2415319," parkir penuh, tapi pemandangan indah "
+37,2026-02-06,Pantai Kuta,Pantai,Asing,61,1469744," parkir penuh, tapi pemandangan indah "
+38,2026-02-07,Sanur,Pantai,Asing,210,4018958," parkir penuh, tapi pemandangan indah "
+39,2026-02-08,Tanah Lot,Pura,Asing,346,1811365,Pelayanan kurang ramah :(
+40,2026-02-09,Pantai Kuta,Pantai,Mancanegara,86,3555720,Tempatnya BAGUS sekali!!! recommended.
+41,2026-02-10,Sanur,Pantai,DOMESTIK,119,3924861," parkir penuh, tapi pemandangan indah "
+42,2026-02-11,Tanah Lot,Pura,mancanegara ,143,4372841,Harga tiket terjangkau dan bersih.
+43,2026-02-12,Pantai Kuta,Pantai,mancanegara ,99,2931271,Harga tiket terjangkau dan bersih.
+44,2026-02-13,Ubud Palace,Budaya,Mancanegara,367,2016486,Harga tiket terjangkau dan bersih.
+45,2026-02-14,Pantai Kuta,Pantai,Asing,273,3352030,Pelayanan kurang ramah :(
+46,2026-02-15,Tanah Lot,Pura,domestik,185,2156194,Tempatnya BAGUS sekali!!! recommended.
+47,2026-02-16,Ubud Palace,Budaya,mancanegara ,142,2960197,Pelayanan kurang ramah :(
+48,2026-02-17,Ubud Palace,Budaya,domestik,364,542225,Harga tiket terjangkau dan bersih.
+49,2026-02-18,Pantai Kuta,Pantai,DOMESTIK,228,2776003,Tempatnya BAGUS sekali!!! recommended.
+50,2026-02-19,Ubud Palace,Budaya,domestik,226,4854964,Pelayanan kurang ramah :(
+51,2026-02-20,Tanah Lot,Pura,Asing,384,1788035,Pelayanan kurang ramah :(
+52,2026-02-21,Sanur,Pantai,mancanegara ,97,3778741,Tempatnya BAGUS sekali!!! recommended.
+53,2026-02-22,Sanur,Pantai,DOMESTIK,176,1986022," parkir penuh, tapi pemandangan indah "
+54,2026-02-23,Sanur,Pantai,Mancanegara,261,963744,Harga tiket terjangkau dan bersih.
+55,2026-02-24,Pantai Kuta,Pantai,domestik,155,2126324,Tempatnya BAGUS sekali!!! recommended.
+56,2026-02-25,Sanur,Pantai,Mancanegara,127,4757301,Pelayanan kurang ramah :(
+57,2026-02-26,Pantai Kuta,Pantai,domestik,74,3583403,Tempatnya BAGUS sekali!!! recommended.
+58,2026-02-27,Tanah Lot,Pura,Mancanegara,117,1716171,Pelayanan kurang ramah :(
+59,2026-02-28,Pantai Kuta,Pantai,DOMESTIK,99,2594845,Pelayanan kurang ramah :(
+60,2026-03-01,Pantai Kuta,Pantai,DOMESTIK,83,3265621," parkir penuh, tapi pemandangan indah "

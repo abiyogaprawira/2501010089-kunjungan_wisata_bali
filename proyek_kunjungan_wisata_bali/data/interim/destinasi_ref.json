@@ -1,0 +1,137 @@
+[
+  {
+    "_id": 1,
+    "nama": "Pantai Kuta",
+    "kategori": "Pantai",
+    "lokasi": {
+      "kabupaten": "Badung",
+      "lat": -8.7175,
+      "lon": 115.1685
+    },
+    "fasilitas": [
+      "parkir",
+      "toilet",
+      "sewa papan selancar"
+    ],
+    "info_pantai": {
+      "aman_berenang": false,
+      "cocok_untuk": [
+        "selancar",
+        "sunset"
+      ]
+    },
+    "foto": [
+      {
+        "berkas": "kuta_sunset_01.jpg",
+        "resolusi": "4000x3000",
+        "ukuran_kb": 2850,
+        "tag": [
+          "sunset",
+          "pantai"
+        ],
+        "lisensi": "CC BY 4.0"
+      },
+      {
+        "berkas": "kuta_selancar_02.jpg",
+        "resolusi": "1920x1080",
+        "ukuran_kb": 940,
+        "tag": [
+          "selancar"
+        ],
+        "lisensi": "CC BY 4.0"
+      }
+    ]
+  },
+  {
+    "_id": 2,
+    "nama": "Tanah Lot",
+    "kategori": "Pura",
+    "lokasi": {
+      "kabupaten": "Tabanan",
+      "lat": -8.6212,
+      "lon": 115.0868
+    },
+    "fasilitas": [
+      "parkir",
+      "toilet",
+      "pusat oleh-oleh"
+    ],
+    "aturan_berpakaian": {
+      "kamen_wajib": true,
+      "keterangan": "kain dan selendang tersedia di pintu masuk"
+    },
+    "foto": [
+      {
+        "berkas": "tanahlot_pura_01.jpg",
+        "resolusi": "4000x3000",
+        "ukuran_kb": 3120,
+        "tag": [
+          "pura",
+          "sunset"
+        ],
+        "lisensi": "CC BY 4.0"
+      }
+    ]
+  },
+  {
+    "_id": 3,
+    "nama": "Ubud Palace",
+    "kategori": "Budaya",
+    "lokasi": {
+      "kabupaten": "Gianyar",
+      "lat": -8.5069,
+      "lon": 115.2625
+    },
+    "fasilitas": [
+      "toilet"
+    ],
+    "jadwal_pertunjukan": [
+      {
+        "hari": "Senin",
+        "tari": "Legong",
+        "jam": "19:30"
+      },
+      {
+        "hari": "Kamis",
+        "tari": "Barong",
+        "jam": "19:30"
+      }
+    ],
+    "foto": []
+  },
+  {
+    "_id": 4,
+    "nama": "Sanur",
+    "kategori": "Pantai",
+    "lokasi": {
+      "kabupaten": "Denpasar",
+      "lat": -8.6878,
+      "lon": 115.262
+    },
+    "fasilitas": [
+      "parkir",
+      "toilet",
+      "jalur sepeda",
+      "penyeberangan ke Nusa Penida"
+    ],
+    "info_pantai": {
+      "aman_berenang": true,
+      "cocok_untuk": [
+        "sunrise",
+        "keluarga",
+        "bersepeda"
+      ]
+    },
+    "foto": [
+      {
+        "berkas": "sanur_sunrise_01.jpg",
+        "resolusi": "3000x2000",
+        "ukuran_kb": 1640,
+        "tag": [
+          "sunrise"
+        ],
+        "lisensi": "CC BY-SA 4.0"
+      }
+    ]
+  }
+]

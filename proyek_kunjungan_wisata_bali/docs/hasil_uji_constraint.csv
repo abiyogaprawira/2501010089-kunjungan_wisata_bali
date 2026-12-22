@@ -1,0 +1,11 @@
+no,pernyataan,status,pesan_error
+1,"INSERT INTO destinasi (nama, kategori) VALUES ('Uji A', 'Belanja')",DITOLAK,CHECK constraint failed: ck_destinasi_kategori
+2,"INSERT INTO destinasi (nama, kategori) VALUES ('Tanah Lot', 'Pura')",DITOLAK,UNIQUE constraint failed: destinasi.nama
+3,"INSERT INTO destinasi (nama, kategori, latitude) VALUES ('Uji B', 'Ala",DITOLAK,CHECK constraint failed: ck_destinasi_lat
+4,"INSERT INTO transaksi (id_destinasi, tanggal, asal_pengunjung, jumlah_",DITOLAK,FOREIGN KEY constraint failed
+5,"INSERT INTO transaksi (id_destinasi, tanggal, asal_pengunjung, jumlah_",DITOLAK,CHECK constraint failed: ck_transaksi_jumlah
+6,"INSERT INTO transaksi (id_destinasi, tanggal, asal_pengunjung, jumlah_",DITOLAK,CHECK constraint failed: ck_transaksi_jumlah
+7,"INSERT INTO transaksi (id_destinasi, tanggal, asal_pengunjung, jumlah_",DITOLAK,CHECK constraint failed: ck_transaksi_asal
+8,"INSERT INTO transaksi (id_destinasi, tanggal, asal_pengunjung, jumlah_",DITOLAK,CHECK constraint failed: ck_transaksi_tanggal
+9,"INSERT INTO transaksi (id_destinasi, tanggal, asal_pengunjung, jumlah_",DITOLAK,NOT NULL constraint failed: transaksi.tanggal
+10,DELETE FROM destinasi WHERE nama = 'Sanur',DITOLAK,FOREIGN KEY constraint failed

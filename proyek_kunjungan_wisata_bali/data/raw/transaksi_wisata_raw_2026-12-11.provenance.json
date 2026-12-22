@@ -1,0 +1,14 @@
+{
+  "berkas": "data/raw/transaksi_wisata_raw_2026-12-11.csv",
+  "judul": "Transaksi kunjungan objek wisata Bali (mentah)",
+  "sumber": "Data contoh FIKTIF untuk praktikum BIFP-243 (disimulasikan sebagai ekspor formulir input petugas loket)",
+  "metode_akuisisi": "ekspor CSV dari formulir input, tanpa pengolahan",
+  "tanggal_akuisisi": "2026-12-11",
+  "periode_data": "2026-01-01 s.d. 2026-03-01",
+  "jumlah_baris": 69,
+  "jumlah_kolom": 9,
+  "lisensi": "hanya untuk keperluan pembelajaran",
+  "data_pribadi": "tidak ada",
+  "checksum_sha256": "f75f0e65b9de351ee694af1bf5d6fb05a7ea165f7f0ce69f80878fb5a2884673",
+  "catatan": "READ-ONLY. Jangan diedit atau ditimpa; semua perbaikan dilakukan di notebook dan disimpan ke data/interim."
+}

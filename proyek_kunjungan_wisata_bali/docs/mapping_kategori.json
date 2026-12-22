@@ -1,0 +1,14 @@
+{
+  "asal_pengunjung": {
+    "mapping": {
+      "domestik": "Domestik",
+      "DOMESTIK": "Domestik",
+      "Domestik": "Domestik",
+      "mancanegara": "Mancanegara",
+      "Mancanegara": "Mancanegara",
+      "Asing": "Mancanegara"
+    },
+    "pra_proses": "str.strip() sebelum map",
+    "nilai_tidak_dikenal": "Tidak Diketahui"
+  }
+}
