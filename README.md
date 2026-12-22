@@ -1,4 +1,4 @@
-[README (3).md](https://github.com/user-attachments/files/36717432/README.3.md)
+
 # Proyek Kunjungan Wisata Bali
 
 Pipeline akuisisi dan manajemen data kunjungan wisata Bali, mulai dari data mentah, pembersihan, transformasi, dataset final berversi, basis data SQLite, hingga dokumen JSON.
